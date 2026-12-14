@@ -7,7 +7,7 @@
 # identical, reproducible image on linux/amd64 and linux/arm64.
 
 # uv: a named stage rather than COPY --from=<image>, because Dependabot only reads FROM lines.
-FROM ghcr.io/astral-sh/uv:0.5.18@sha256:e2101b9e627153b8fe4e8a1249cc4194f1b38ece7f28a5a9b8f958e3b560e69c AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 
 # python:3.12-alpine — smaller footprint, musl-based, far fewer OS-level CVEs.
 # All runtime deps (boto3, pystac, pillow, httpx …) ship musllinux wheels on PyPI so no build
